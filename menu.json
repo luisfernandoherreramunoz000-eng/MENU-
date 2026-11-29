@@ -262,11 +262,20 @@
     },
     {
      "n": "Alitas en salsa BBQ",
-     "d": "3 alitas + papas a la francesa ",
+     "d": "3 alitas + papas a la francesa + gaseosa personal",
      "p": 13800,
      "old": 0,
      "img": "img/alitas-en-salsa-bbq-mwz9ykiw1.jpg",
-     "soldout": false,
+     "soldout": true,
+     "hide": false
+    },
+    {
+     "n": "Alitas en salsa BBQ x 6",
+     "d": "6 alitas en salsa BBQ+ papas a la francesa ",
+     "p": 19900,
+     "old": 22000,
+     "img": "img/alitas-en-salsa-bbq-x-6-mx24fzeh0.jpg",
+     "soldout": true,
      "hide": false
     }
    ]
